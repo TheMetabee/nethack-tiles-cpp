@@ -71,6 +71,23 @@ To inspect the page, set `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS` to
 `--remote-debugging-port=9222` before starting the app, then open
 `edge://inspect` or `chrome://inspect`.
 
+## Web version
+
+The same terminal and tiles in a browser, for a NetHack 5.0 served by
+[ttyd](https://github.com/tsl0922/ttyd) and built with `TTY_TILES_ESCCODES`.
+There is no SSH, profiles or saved passwords; `frontend/src/web/` stands in
+for the C++ backend.
+
+```sh
+cd frontend
+npx pnpm@11.8.0 run dev:web    # http://localhost:1421/web.html
+```
+
+This expects ttyd on `http://127.0.0.1:7681`; set `TTYD_URL` for another
+address. `pnpm run build:web` writes the whole page, tiles included, to
+`frontend/dist-web/web.html`. ttyd can serve it as its own page:
+`ttyd --writable --index web.html ...`.
+
 ## Run on Linux
 
 Install the development files for WebKitGTK and libsecret (Ubuntu 24.04),

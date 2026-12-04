@@ -4,5 +4,6 @@
 CMakeUserPresets.json
 /frontend/node_modules/
 /frontend/dist/
+/frontend/dist-web/
 /tools/rust-compat/target/
 /tools/rust-compat/Cargo.lock

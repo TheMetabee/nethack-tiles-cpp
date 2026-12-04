@@ -1,0 +1,23 @@
+/* The licence text lies over the game, which keeps its size behind it. */
+.licenses {
+  position: fixed;
+  inset: 44px 0 0 0;
+  z-index: 20;
+  overflow: auto;
+  padding: 16px;
+  background: #0d1416;
+}
+
+.licenses pre {
+  white-space: pre-wrap;
+}
+
+/*
+ * In a tall or very large window the terminal stops short of its box, and
+ * xterm's own black viewport and scroll bar would show below it. NetHack has no
+ * scrollback, so neither is wanted.
+ */
+.terminal-host .xterm .xterm-viewport {
+  background-color: transparent !important;
+  overflow: hidden !important;
+}

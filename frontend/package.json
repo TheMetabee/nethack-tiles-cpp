@@ -6,6 +6,8 @@
   "packageManager": "pnpm@11.8.0",
   "scripts": {
     "dev": "vite",
+    "dev:web": "vite --config vite.web.config.ts",
+    "build:web": "tsc && vite build --config vite.web.config.ts",
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
